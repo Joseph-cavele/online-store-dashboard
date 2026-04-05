@@ -12,6 +12,7 @@
   "dependencies": {
     "@headlessui/react": "^2.2.9",
     "@heroicons/react": "^2.2.0",
+    "@tailwindcss/vite": "^4.2.2",
     "framer-motion": "^12.23.25",
     "lucide-react": "^0.263.0",
     "react": "^18.3.1",
